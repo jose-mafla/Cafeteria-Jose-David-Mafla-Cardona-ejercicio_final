@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cafetería Aroma</title>
+    <link rel="stylesheet" href="/static/estilos.css">
+</head>
+<body>
+    <div class="tarjeta">
+        <h1 class="titulo">Cafetería Aroma</h1>
+        
+        <ul class="lista-productos">
+            <li><span>café</span> <span>$3.000</span></li>
+            <li><span>té</span> <span>$2.500</span></li>
+            <li><span>jugo</span> <span>$4.000</span></li>
+            <li><span>granizado</span> <span>$10.000</span></li>
+        </ul>
+
+        <form action="/pedido" method="POST">
+            <label>Nombre del cliente:</label>
+            <input type="text" name="nombre">
+
+            <label>Producto:</label>
+            <input type="text" name="producto" placeholder="café, té, jugo o granizado">
+
+            <label>Cantidad:</label>
+            <input type="number" name="cantidad">
+
+            <button type="submit" class="boton">Registrar Pedido</button>
+        </form>
+    </div>
+</body>
+</html>
